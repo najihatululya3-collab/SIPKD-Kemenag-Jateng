@@ -1,0 +1,48 @@
+{
+  "expo": {
+    "name": "SIPKD Kemenag",
+    "slug": "sipkd-kemenag-jateng",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "backgroundColor": "#F7F9F8",
+    "icon": "./assets/icon.png",
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#00391B"
+    },
+    "scheme": "sipkd",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "id.go.kemenag.jateng.sipkd",
+      "infoPlist": {
+        "NSCameraUsageDescription": "SIPKD Kemenag hanya menggunakan kamera untuk memindai QR Code kendaraan dinas oleh petugas Satpam."
+      }
+    },
+    "android": {
+      "package": "id.go.kemenag.jateng.sipkd",
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#006837"
+      },
+      "permissions": [
+        "android.permission.CAMERA"
+      ],
+      "usesCleartextTraffic": false
+    },
+    "plugins": [
+      "expo-secure-store",
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "Izinkan SIPKD Kemenag mengakses kamera khusus untuk memindai QR Code kendaraan dinas.",
+          "recordAudioAndroid": false
+        }
+      ]
+    ],
+    "extra": {
+      "apiUrl": ""
+    }
+  }
+}

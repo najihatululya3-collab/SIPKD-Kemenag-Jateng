@@ -1,0 +1,609 @@
+<!DOCTYPE html><html lang="id"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dashboard Admin BMN — SIPKD Kanwil Kemenag Prov. Jawa Tengah</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="d981a35018878c58===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'kemenag-green': '#006837',
+        'kemenag-gold': '#C89D28',
+        'kemenag-gold-soft': '#FFEFD2',
+        'kemenag-green-tint': '#E9F4E7',
+        'kemenag-green-dark': '#00391B',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+        'success': '#16A34A',
+        'on-success': '#272727',
+        'success-tint': '#DCFCE7',
+        'danger': '#DC2626',
+        'on-danger': '#FFFFFF',
+        'warning': '#EA580C',
+        'warning-tint': '#FFEDD5',
+        'light-primary': '#006837',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#E9F4E7',
+        'light-on-primary-container': '#00210E',
+        'light-secondary': '#576157',
+        'light-on-secondary': '#FFFFFF',
+        'light-surface': '#F7F9F8',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#EFF1F0',
+        'light-surface-container': '#E1E3E2',
+        'light-on-surface': '#191C1C',
+        'light-on-surface-variant': '#444747',
+        'light-outline': '#757877',
+        'light-outline-variant': '#C4C7C6',
+        'dark-primary': '#67BD82',
+        'dark-on-primary': '#00210E',
+        'dark-primary-container': '#00522A',
+        'dark-on-primary-container': '#C3FFD0',
+        'dark-secondary': '#BEC9BE',
+        'dark-on-secondary': '#141E16',
+        'dark-surface': '#141E16',
+        'dark-surface-container-lowest': '#00210E',
+        'dark-surface-container-low': '#191C1C',
+        'dark-surface-container': '#29332B',
+        'dark-on-surface': '#EFF1F0',
+        'dark-on-surface-variant': '#BEC9BE',
+        'dark-outline': '#8E9191',
+        'dark-outline-variant': '#3F4940',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '10px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'headline': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'title': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+        'mono': ['"Fira Code"', 'monospace'],
+      },
+      fontSize: {
+        'display-md': ['36px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-md-mobile': ['28px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['28px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'headline-sm': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['13px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '500' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'mono-sm': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '240ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-screen flex bg-light-surface">
+    <!-- 1. Sidebar Kiri (Hijau Kemenag #006837) -->
+    <aside aria-label="Navigasi Admin BMN" class="w-60 shrink-0 min-h-screen bg-kemenag-green text-light-on-primary flex flex-col justify-between">
+      <div class="flex flex-col">
+        <!-- Brand Header -->
+        <div class="px-gutter-lg py-gutter-lg border-b border-light-on-primary/15 flex items-center gap-gutter-sm">
+          <div class="w-10 h-10 rounded-full bg-light-surface-container-lowest/10 border border-kemenag-gold/70 flex items-center justify-center shrink-0" role="img" aria-label="Placeholder Logo Kemenag">
+            <div class="w-8 h-8 rounded-full bg-light-surface-container-lowest flex items-center justify-center">
+              <span class="material-symbols-outlined text-[18px] text-kemenag-green" aria-hidden="true">account_balance</span>
+            </div>
+          </div>
+          <div class="flex flex-col min-w-0">
+            <span data-design-text-token="title-md" class="font-headline text-title-md text-light-on-primary leading-tight">SIPKD Kanwil Jateng</span>
+            <span data-design-text-token="body-sm" class="font-body text-body-sm text-kemenag-gold-soft/90">Pengelola BMN</span>
+          </div>
+        </div>
+
+        <!-- Daftar Menu -->
+        <nav aria-label="Menu Utama" class="px-gutter-sm py-gutter-md flex flex-col gap-1">
+          <a href="#dashboard" aria-current="page" class="flex items-center gap-3 px-3 py-2.5 rounded-sm bg-kemenag-green-dark/70 border-l-4 border-l-kemenag-gold text-light-on-primary">
+            <span class="material-symbols-outlined text-[20px] text-kemenag-gold" style="font-variation-settings: &#39;wght&#39; 300;" aria-hidden="true">dashboard</span>
+            <span data-design-text-token="label-lg" class="font-label text-label-lg">Dashboard</span>
+          </a>
+
+          <a href="#pengajuan-masuk" class="flex items-center justify-between gap-2 px-3 py-2.5 rounded-sm text-light-on-primary/85 hover:bg-kemenag-green-dark/40 hover:text-light-on-primary transition-colors duration-state-change ease-state-change">
+            <span class="flex items-center gap-3">
+              <span class="material-symbols-outlined text-[20px]" style="font-variation-settings: &#39;wght&#39; 300;" aria-hidden="true">inbox</span>
+              <span data-design-text-token="label-md" class="font-label text-label-md">Pengajuan Masuk</span>
+            </span>
+            <span class="inline-flex items-center justify-center min-w-6 h-5 px-1.5 rounded-full bg-kemenag-gold text-kemenag-green-dark font-label text-label-sm font-bold tabular-nums">4</span>
+          </a>
+
+          <a href="#armada" class="flex items-center gap-3 px-3 py-2.5 rounded-sm text-light-on-primary/85 hover:bg-kemenag-green-dark/40 hover:text-light-on-primary transition-colors duration-state-change ease-state-change">
+            <span class="material-symbols-outlined text-[20px]" style="font-variation-settings: &#39;wght&#39; 300;" aria-hidden="true">directions_car</span>
+            <span data-design-text-token="label-md" class="font-label text-label-md">Data Armada &amp; QR Code</span>
+          </a>
+
+          <a href="#log-gerbang" class="flex items-center gap-3 px-3 py-2.5 rounded-sm text-light-on-primary/85 hover:bg-kemenag-green-dark/40 hover:text-light-on-primary transition-colors duration-state-change ease-state-change">
+            <span class="material-symbols-outlined text-[20px]" style="font-variation-settings: &#39;wght&#39; 300;" aria-hidden="true">swap_horiz</span>
+            <span data-design-text-token="label-md" class="font-label text-label-md">Log Gerbang Kendaraan</span>
+          </a>
+
+          <a href="#laporan" class="flex items-center gap-3 px-3 py-2.5 rounded-sm text-light-on-primary/85 hover:bg-kemenag-green-dark/40 hover:text-light-on-primary transition-colors duration-state-change ease-state-change">
+            <span class="material-symbols-outlined text-[20px]" style="font-variation-settings: &#39;wght&#39; 300;" aria-hidden="true">description</span>
+            <span data-design-text-token="label-md" class="font-label text-label-md">Laporan &amp; Berita Acara</span>
+          </a>
+
+          <a href="#pegawai" class="flex items-center gap-3 px-3 py-2.5 rounded-sm text-light-on-primary/85 hover:bg-kemenag-green-dark/40 hover:text-light-on-primary transition-colors duration-state-change ease-state-change">
+            <span class="material-symbols-outlined text-[20px]" style="font-variation-settings: &#39;wght&#39; 300;" aria-hidden="true">group</span>
+            <span data-design-text-token="label-md" class="font-label text-label-md">Data Pegawai</span>
+          </a>
+
+          <a href="#pengaturan" class="flex items-center gap-3 px-3 py-2.5 rounded-sm text-light-on-primary/85 hover:bg-kemenag-green-dark/40 hover:text-light-on-primary transition-colors duration-state-change ease-state-change">
+            <span class="material-symbols-outlined text-[20px]" style="font-variation-settings: &#39;wght&#39; 300;" aria-hidden="true">settings</span>
+            <span data-design-text-token="label-md" class="font-label text-label-md">Pengaturan</span>
+          </a>
+        </nav>
+      </div>
+
+      <!-- Footer Sidebar -->
+      <div class="px-gutter-lg py-gutter-md border-t border-light-on-primary/15">
+        <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-primary/75">
+          Kanwil Kemenag Prov. Jawa Tengah
+        </p>
+      </div>
+    </aside>
+
+    <!-- Area Konten Utama -->
+    <div class="flex-1 min-w-0 flex flex-col">
+      <!-- 2. Top Header (Putih bersih dengan garis bawah tipis) -->
+      <header class="bg-light-surface-container-lowest border-b border-light-outline-variant/60 px-gutter-lg py-gutter-md flex flex-wrap items-center justify-between gap-gutter-md">
+        <div class="flex flex-col gap-0.5">
+          <h1 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface">
+            Ringkasan Operasional Kendaraan
+          </h1>
+          <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">
+            Senin, 21 Desember 2026 • Bagian Umum &amp; BMN
+          </p>
+        </div>
+
+        <div class="flex items-center gap-gutter-md">
+          <!-- Tombol Aksi Cepat -->
+          <!-- COMPONENT: button-primary -->
+          <button data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="button" class="inline-flex items-center gap-1.5 px-gutter-md py-2.5 rounded bg-light-primary text-light-on-primary font-label text-label-md shadow-sm hover:bg-kemenag-green-dark focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary focus-visible:ring-offset-2 transition-colors duration-state-change ease-state-change cursor-pointer">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">add</span>
+            <span data-design-text-token="label-md">Input Pinjam Mendadak</span>
+          </button>
+
+          <div class="h-7 w-px bg-light-outline-variant/60" aria-hidden="true"></div>
+
+          <!-- Profil Admin -->
+          <div class="flex items-center gap-gutter-sm">
+            <div class="w-9 h-9 rounded-full bg-kemenag-green-tint border border-kemenag-gold/50 text-light-primary flex items-center justify-center font-headline text-label-md font-bold">
+              AB
+            </div>
+            <div class="flex flex-col">
+              <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">Admin Bagian Umum</span>
+              <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Pengelola BMN</span>
+            </div>
+          </div>
+        </div>
+      </header>
+
+      <!-- Konten Dashboard -->
+      <main class="flex-1 p-gutter-md flex flex-col gap-gutter-md">
+        <!-- 3. Baris 4 Kartu Statistik (KPI Cards) -->
+        <section aria-label="Statistik Armada" class="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-4 gap-gutter-md items-stretch">
+          <!-- KPI 1: Total Armada Dinas -->
+          <article class="h-full bg-light-surface-container-lowest border border-light-outline-variant/60 rounded-lg p-gutter-md shadow-[0_4px_20px_rgba(0,33,14,0.03)] flex items-center justify-between gap-gutter-sm">
+            <div class="flex flex-col gap-1">
+              <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant">Total Armada Dinas</span>
+              <span data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface tabular-nums">24 Unit</span>
+            </div>
+            <div class="w-11 h-11 rounded-md bg-light-surface-container-low text-light-on-surface flex items-center justify-center shrink-0">
+              <span class="material-symbols-outlined text-[24px]" aria-hidden="true">directions_car</span>
+            </div>
+          </article>
+
+          <!-- KPI 2: Mobil Tersedia (Aksen Ikon Hijau) -->
+          <article class="h-full bg-light-surface-container-lowest border border-light-outline-variant/60 rounded-lg p-gutter-md shadow-[0_4px_20px_rgba(0,33,14,0.03)] flex items-center justify-between gap-gutter-sm">
+            <div class="flex flex-col gap-1">
+              <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant">Mobil Tersedia</span>
+              <span data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface tabular-nums">15 Unit</span>
+            </div>
+            <div class="w-11 h-11 rounded-md bg-kemenag-green-tint text-light-primary flex items-center justify-center shrink-0">
+              <span class="material-symbols-outlined text-[24px]" aria-hidden="true">check_circle</span>
+            </div>
+          </article>
+
+          <!-- KPI 3: Sedang Dipinjam (Aksen Ikon Emas) -->
+          <article class="h-full bg-light-surface-container-lowest border border-light-outline-variant/60 rounded-lg p-gutter-md shadow-[0_4px_20px_rgba(0,33,14,0.03)] flex items-center justify-between gap-gutter-sm">
+            <div class="flex flex-col gap-1">
+              <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant">Sedang Dipinjam</span>
+              <span data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface tabular-nums">7 Unit</span>
+            </div>
+            <div class="w-11 h-11 rounded-md bg-kemenag-gold-soft text-kemenag-gold flex items-center justify-center shrink-0">
+              <span class="material-symbols-outlined text-[24px]" aria-hidden="true">commute</span>
+            </div>
+          </article>
+
+          <!-- KPI 4: Menunggu Persetujuan (Aksen Ikon Oranye) -->
+          <article class="h-full bg-light-surface-container-lowest border border-light-outline-variant/60 rounded-lg p-gutter-md shadow-[0_4px_20px_rgba(0,33,14,0.03)] flex items-center justify-between gap-gutter-sm">
+            <div class="flex flex-col gap-1">
+              <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant">Menunggu Persetujuan</span>
+              <span data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface tabular-nums">4 Pengajuan</span>
+            </div>
+            <div class="w-11 h-11 rounded-md bg-warning-tint text-warning flex items-center justify-center shrink-0">
+              <span class="material-symbols-outlined text-[24px]" aria-hidden="true">pending_actions</span>
+            </div>
+          </article>
+        </section>
+
+        <!-- 4. Bagian Utama: 2 Kolom Asimetris -->
+        <div class="grid grid-cols-1 xl:grid-cols-[1fr_290px] gap-gutter-md items-start">
+          <!-- Kolom Kiri (Lebih Lebar): Tabel Pengajuan Peminjaman Terbaru -->
+          <section aria-label="Pengajuan Peminjaman Terbaru" class="min-w-0 bg-light-surface-container-lowest border border-light-outline-variant/60 rounded-lg shadow-[0_4px_20px_rgba(0,33,14,0.03)] overflow-hidden">
+            <header class="px-gutter-lg py-gutter-md border-b border-light-outline-variant/50 flex items-center justify-between gap-gutter-md">
+              <div class="flex items-center gap-gutter-sm">
+                <h2 data-design-text-token="title-md" class="font-headline text-title-md text-light-on-surface">
+                  Pengajuan Peminjaman Terbaru
+                </h2>
+                <span class="inline-flex items-center px-2 py-0.5 rounded-full bg-warning-tint text-light-on-surface font-label text-label-sm">
+                  4 Menunggu
+                </span>
+              </div>
+              <a href="#semua-pengajuan" class="font-label text-label-md text-light-primary hover:underline">
+                <span data-design-text-token="label-md">Lihat Semua</span>
+              </a>
+            </header>
+
+            <div class="overflow-x-auto">
+              <table class="w-full text-left border-collapse">
+                <thead>
+                  <tr class="bg-light-surface-container-low/70 border-b border-light-outline-variant/60">
+                    <th scope="col" class="px-3 py-3 font-label text-label-sm text-light-on-surface-variant">Pegawai &amp; Bidang</th>
+                    <th scope="col" class="px-3 py-3 font-label text-label-sm text-light-on-surface-variant">Mobil &amp; Plat</th>
+                    <th scope="col" class="px-3 py-3 font-label text-label-sm text-light-on-surface-variant">Jadwal &amp; Tujuan</th>
+                    <th scope="col" class="px-3 py-3 font-label text-label-sm text-light-on-surface-variant">Surat Tugas</th>
+                    <th scope="col" class="px-3 py-3 font-label text-label-sm text-light-on-surface-variant">Status</th>
+                    <th scope="col" class="px-3 py-3 font-label text-label-sm text-light-on-surface-variant text-right">Aksi</th>
+                  </tr>
+                </thead>
+                <tbody class="divide-y divide-light-outline-variant/40">
+                  <!-- Baris 1 -->
+                  <tr class="hover:bg-light-surface/60 transition-colors duration-state-change">
+                    <td class="px-3 py-3.5 align-top">
+                      <div class="flex flex-col">
+                        <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">Budi Santoso, S.Ag</span>
+                        <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Pendidikan Madrasah</span>
+                      </div>
+                    </td>
+                    <td class="px-3 py-3.5 align-top">
+                      <div class="flex flex-col gap-1">
+                        <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface">Innova Reborn</span>
+                        <span class="inline-flex self-start whitespace-nowrap px-1.5 py-0.5 rounded-sm bg-error text-on-error font-mono text-label-sm tabular-nums">H 1045 XA</span>
+                      </div>
+                    </td>
+                    <td class="px-3 py-3.5 align-top">
+                      <div class="flex flex-col">
+                        <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface">Kankemenag Magelang</span>
+                        <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant tabular-nums">21 Des • 08:00 - 16:00</span>
+                      </div>
+                    </td>
+                    <td class="px-3 py-3.5 align-top">
+                      <a href="#pdf-1" class="inline-flex items-center gap-1 whitespace-nowrap px-2 py-1 rounded-sm bg-light-surface-container-low hover:bg-light-surface-container text-light-on-surface transition-colors">
+                        <span class="material-symbols-outlined text-[16px] text-danger" aria-hidden="true">picture_as_pdf</span>
+                        <span data-design-text-token="label-sm" class="font-label text-label-sm">ST-142.pdf</span>
+                      </a>
+                    </td>
+                    <td class="px-3 py-3.5 align-top">
+                      <span class="status-badge inline-flex items-center px-2.5 py-0.5 rounded-full bg-warning-tint text-light-on-surface font-label text-label-sm">
+                        Menunggu
+                      </span>
+                    </td>
+                    <td class="px-3 py-3.5 align-top text-right">
+                      <div class="inline-flex items-center gap-1.5">
+                        <button type="button" class="btn-approve px-2.5 py-1.5 rounded-sm bg-light-primary text-light-on-primary font-label text-label-sm hover:bg-kemenag-green-dark transition-colors cursor-pointer">
+                          Setujui
+                        </button>
+                        <button type="button" class="btn-reject px-2.5 py-1.5 rounded-sm border border-danger text-danger bg-light-surface-container-lowest font-label text-label-sm hover:bg-danger hover:text-on-danger transition-colors cursor-pointer">
+                          Tolak
+                        </button>
+                      </div>
+                    </td>
+                  </tr>
+
+                  <!-- Baris 2 -->
+                  <tr class="hover:bg-light-surface/60 transition-colors duration-state-change">
+                    <td class="px-3 py-3.5 align-top">
+                      <div class="flex flex-col">
+                        <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">Siti Aminah, M.Pd</span>
+                        <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Bimas Islam</span>
+                      </div>
+                    </td>
+                    <td class="px-3 py-3.5 align-top">
+                      <div class="flex flex-col gap-1">
+                        <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface">Innova Zenix</span>
+                        <span class="inline-flex self-start whitespace-nowrap px-1.5 py-0.5 rounded-sm bg-error text-on-error font-mono text-label-sm tabular-nums">H 1024 XA</span>
+                      </div>
+                    </td>
+                    <td class="px-3 py-3.5 align-top">
+                      <div class="flex flex-col">
+                        <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface">Kankemenag Surakarta</span>
+                        <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant tabular-nums">22 Des • 07:30 - 17:00</span>
+                      </div>
+                    </td>
+                    <td class="px-3 py-3.5 align-top">
+                      <a href="#pdf-2" class="inline-flex items-center gap-1 whitespace-nowrap px-2 py-1 rounded-sm bg-light-surface-container-low hover:bg-light-surface-container text-light-on-surface transition-colors">
+                        <span class="material-symbols-outlined text-[16px] text-danger" aria-hidden="true">picture_as_pdf</span>
+                        <span data-design-text-token="label-sm" class="font-label text-label-sm">ST-143.pdf</span>
+                      </a>
+                    </td>
+                    <td class="px-3 py-3.5 align-top">
+                      <span class="status-badge inline-flex items-center px-2.5 py-0.5 rounded-full bg-warning-tint text-light-on-surface font-label text-label-sm">
+                        Menunggu
+                      </span>
+                    </td>
+                    <td class="px-3 py-3.5 align-top text-right">
+                      <div class="inline-flex items-center gap-1.5">
+                        <button type="button" class="btn-approve px-2.5 py-1.5 rounded-sm bg-light-primary text-light-on-primary font-label text-label-sm hover:bg-kemenag-green-dark transition-colors cursor-pointer">
+                          Setujui
+                        </button>
+                        <button type="button" class="btn-reject px-2.5 py-1.5 rounded-sm border border-danger text-danger bg-light-surface-container-lowest font-label text-label-sm hover:bg-danger hover:text-on-danger transition-colors cursor-pointer">
+                          Tolak
+                        </button>
+                      </div>
+                    </td>
+                  </tr>
+
+                  <!-- Baris 3 -->
+                  <tr class="hover:bg-light-surface/60 transition-colors duration-state-change">
+                    <td class="px-3 py-3.5 align-top">
+                      <div class="flex flex-col">
+                        <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">Ahmad Fauzi, S.H</span>
+                        <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Haji &amp; Umrah</span>
+                      </div>
+                    </td>
+                    <td class="px-3 py-3.5 align-top">
+                      <div class="flex flex-col gap-1">
+                        <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface">Toyota HiAce</span>
+                        <span class="inline-flex self-start whitespace-nowrap px-1.5 py-0.5 rounded-sm bg-error text-on-error font-mono text-label-sm tabular-nums">H 7012 XC</span>
+                      </div>
+                    </td>
+                    <td class="px-3 py-3.5 align-top">
+                      <div class="flex flex-col">
+                        <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface">Asrama Haji Donohudan</span>
+                        <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant tabular-nums">22 - 23 Des • 2 Hari</span>
+                      </div>
+                    </td>
+                    <td class="px-3 py-3.5 align-top">
+                      <a href="#pdf-3" class="inline-flex items-center gap-1 whitespace-nowrap px-2 py-1 rounded-sm bg-light-surface-container-low hover:bg-light-surface-container text-light-on-surface transition-colors">
+                        <span class="material-symbols-outlined text-[16px] text-danger" aria-hidden="true">picture_as_pdf</span>
+                        <span data-design-text-token="label-sm" class="font-label text-label-sm">ST-144.pdf</span>
+                      </a>
+                    </td>
+                    <td class="px-3 py-3.5 align-top">
+                      <span class="status-badge inline-flex items-center px-2.5 py-0.5 rounded-full bg-warning-tint text-light-on-surface font-label text-label-sm">
+                        Menunggu
+                      </span>
+                    </td>
+                    <td class="px-3 py-3.5 align-top text-right">
+                      <div class="inline-flex items-center gap-1.5">
+                        <button type="button" class="btn-approve px-2.5 py-1.5 rounded-sm bg-light-primary text-light-on-primary font-label text-label-sm hover:bg-kemenag-green-dark transition-colors cursor-pointer">
+                          Setujui
+                        </button>
+                        <button type="button" class="btn-reject px-2.5 py-1.5 rounded-sm border border-danger text-danger bg-light-surface-container-lowest font-label text-label-sm hover:bg-danger hover:text-on-danger transition-colors cursor-pointer">
+                          Tolak
+                        </button>
+                      </div>
+                    </td>
+                  </tr>
+
+                  <!-- Baris 4 -->
+                  <tr class="hover:bg-light-surface/60 transition-colors duration-state-change">
+                    <td class="px-3 py-3.5 align-top">
+                      <div class="flex flex-col">
+                        <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">Drs. Hendra Wijaya</span>
+                        <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Subbagian Tata Usaha</span>
+                      </div>
+                    </td>
+                    <td class="px-3 py-3.5 align-top">
+                      <div class="flex flex-col gap-1">
+                        <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface">Mitsubishi Xpander</span>
+                        <span class="inline-flex self-start whitespace-nowrap px-1.5 py-0.5 rounded-sm bg-error text-on-error font-mono text-label-sm tabular-nums">H 1458 XB</span>
+                      </div>
+                    </td>
+                    <td class="px-3 py-3.5 align-top">
+                      <div class="flex flex-col">
+                        <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface">Kankemenag Semarang</span>
+                        <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant tabular-nums">23 Des • 09:00 - 14:00</span>
+                      </div>
+                    </td>
+                    <td class="px-3 py-3.5 align-top">
+                      <a href="#pdf-4" class="inline-flex items-center gap-1 whitespace-nowrap px-2 py-1 rounded-sm bg-light-surface-container-low hover:bg-light-surface-container text-light-on-surface transition-colors">
+                        <span class="material-symbols-outlined text-[16px] text-danger" aria-hidden="true">picture_as_pdf</span>
+                        <span data-design-text-token="label-sm" class="font-label text-label-sm">ST-145.pdf</span>
+                      </a>
+                    </td>
+                    <td class="px-3 py-3.5 align-top">
+                      <span class="status-badge inline-flex items-center px-2.5 py-0.5 rounded-full bg-warning-tint text-light-on-surface font-label text-label-sm">
+                        Menunggu
+                      </span>
+                    </td>
+                    <td class="px-3 py-3.5 align-top text-right">
+                      <div class="inline-flex items-center gap-1.5">
+                        <button type="button" class="btn-approve px-2.5 py-1.5 rounded-sm bg-light-primary text-light-on-primary font-label text-label-sm hover:bg-kemenag-green-dark transition-colors cursor-pointer">
+                          Setujui
+                        </button>
+                        <button type="button" class="btn-reject px-2.5 py-1.5 rounded-sm border border-danger text-danger bg-light-surface-container-lowest font-label text-label-sm hover:bg-danger hover:text-on-danger transition-colors cursor-pointer">
+                          Tolak
+                        </button>
+                      </div>
+                    </td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </section>
+
+          <!-- Kolom Kanan: Panel Aktivitas Gerbang Terbaru (Live Scan Log) -->
+          <section aria-label="Aktivitas Gerbang Terbaru" class="min-w-0 bg-light-surface-container-lowest border border-light-outline-variant/60 rounded-lg shadow-[0_4px_20px_rgba(0,33,14,0.03)] flex flex-col">
+            <header class="px-gutter-lg py-gutter-md border-b border-light-outline-variant/50 flex items-center justify-between gap-gutter-sm">
+              <div class="flex flex-col gap-0.5">
+                <h2 data-design-text-token="title-md" class="font-headline text-title-md text-light-on-surface">
+                  Aktivitas Gerbang Terbaru
+                </h2>
+                <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Log Keluar-Masuk Gerbang</span>
+              </div>
+              <span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-success-tint text-kemenag-green-dark font-label text-label-sm">
+                <span class="w-1.5 h-1.5 rounded-full bg-success" aria-hidden="true"></span>
+                <span>Live</span>
+              </span>
+            </header>
+
+            <div class="p-gutter-lg">
+              <ol class="relative border-l border-light-outline-variant/70 pl-gutter-md flex flex-col gap-gutter-lg">
+                <!-- Log 1 -->
+                <li class="relative">
+                  <span class="w-2.5 h-2.5 rounded-full bg-kemenag-gold border-2 border-light-surface-container-lowest absolute -left-[21px] top-1.5" aria-hidden="true"></span>
+                  <div class="flex items-center justify-between gap-2 mb-1">
+                    <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums">08:14 WIB</span>
+                    <span class="inline-flex items-center px-2 py-0.5 rounded-full bg-kemenag-gold-soft text-light-on-surface font-label text-label-sm">Keluar</span>
+                  </div>
+                  <div class="flex items-center gap-2">
+                    <span class="font-mono text-label-md font-bold text-light-on-surface tabular-nums">H 1045 XA</span>
+                    <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">• Innova Reborn</span>
+                  </div>
+                  <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant mt-0.5">
+                    Satpam: Ahmad (Pos Utama)
+                  </p>
+                </li>
+
+                <!-- Log 2 -->
+                <li class="relative">
+                  <span class="w-2.5 h-2.5 rounded-full bg-success border-2 border-light-surface-container-lowest absolute -left-[21px] top-1.5" aria-hidden="true"></span>
+                  <div class="flex items-center justify-between gap-2 mb-1">
+                    <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums">07:52 WIB</span>
+                    <span class="inline-flex items-center px-2 py-0.5 rounded-full bg-success-tint text-kemenag-green-dark font-label text-label-sm">Masuk</span>
+                  </div>
+                  <div class="flex items-center gap-2">
+                    <span class="font-mono text-label-md font-bold text-light-on-surface tabular-nums">H 1189 XD</span>
+                    <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">• Avanza Veloz</span>
+                  </div>
+                  <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant mt-0.5">
+                    Satpam: Ahmad (Pos Utama)
+                  </p>
+                </li>
+
+                <!-- Log 3 -->
+                <li class="relative">
+                  <span class="w-2.5 h-2.5 rounded-full bg-kemenag-gold border-2 border-light-surface-container-lowest absolute -left-[21px] top-1.5" aria-hidden="true"></span>
+                  <div class="flex items-center justify-between gap-2 mb-1">
+                    <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums">07:30 WIB</span>
+                    <span class="inline-flex items-center px-2 py-0.5 rounded-full bg-kemenag-gold-soft text-light-on-surface font-label text-label-sm">Keluar</span>
+                  </div>
+                  <div class="flex items-center gap-2">
+                    <span class="font-mono text-label-md font-bold text-light-on-surface tabular-nums">H 7012 XC</span>
+                    <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">• Toyota HiAce</span>
+                  </div>
+                  <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant mt-0.5">
+                    Satpam: Slamet (Pos Timur)
+                  </p>
+                </li>
+
+                <!-- Log 4 -->
+                <li class="relative">
+                  <span class="w-2.5 h-2.5 rounded-full bg-success border-2 border-light-surface-container-lowest absolute -left-[21px] top-1.5" aria-hidden="true"></span>
+                  <div class="flex items-center justify-between gap-2 mb-1">
+                    <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums">06:45 WIB</span>
+                    <span class="inline-flex items-center px-2 py-0.5 rounded-full bg-success-tint text-kemenag-green-dark font-label text-label-sm">Masuk</span>
+                  </div>
+                  <div class="flex items-center gap-2">
+                    <span class="font-mono text-label-md font-bold text-light-on-surface tabular-nums">H 1458 XB</span>
+                    <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">• Mitsubishi Xpander</span>
+                  </div>
+                  <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant mt-0.5">
+                    Satpam: Slamet (Pos Timur)
+                  </p>
+                </li>
+              </ol>
+            </div>
+          </section>
+        </div>
+      </main>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      document.querySelectorAll('.btn-approve').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          var row = btn.closest('tr');
+          if (!row) return;
+          var badge = row.querySelector('.status-badge');
+          if (badge) {
+            badge.className = 'status-badge inline-flex items-center px-2.5 py-0.5 rounded-full bg-success-tint text-kemenag-green-dark font-label text-label-sm';
+            badge.textContent = 'Disetujui';
+          }
+        });
+      });
+
+      document.querySelectorAll('.btn-reject').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          var row = btn.closest('tr');
+          if (!row) return;
+          var badge = row.querySelector('.status-badge');
+          if (badge) {
+            badge.className = 'status-badge inline-flex items-center px-2.5 py-0.5 rounded-full bg-danger text-on-danger font-label text-label-sm';
+            badge.textContent = 'Ditolak';
+          }
+        });
+      });
+    })();
+  </script>
+
+
+</body></html>

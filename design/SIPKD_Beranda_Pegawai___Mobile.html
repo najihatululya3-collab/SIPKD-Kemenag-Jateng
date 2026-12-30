@@ -1,0 +1,425 @@
+<!DOCTYPE html><html lang="id"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Beranda Pegawai — SIPKD Kanwil Kemenag Prov. Jawa Tengah</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="d981a35018878c58===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'kemenag-green': '#006837',
+        'kemenag-gold': '#C89D28',
+        'kemenag-gold-soft': '#FFEFD2',
+        'kemenag-green-tint': '#E9F4E7',
+        'kemenag-green-dark': '#00391B',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+        'success': '#16A34A',
+        'on-success': '#272727',
+        'success-tint': '#DCFCE7',
+        'danger': '#DC2626',
+        'on-danger': '#FFFFFF',
+        'warning': '#EA580C',
+        'warning-tint': '#FFEDD5',
+        'light-primary': '#006837',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#E9F4E7',
+        'light-on-primary-container': '#00210E',
+        'light-secondary': '#576157',
+        'light-on-secondary': '#FFFFFF',
+        'light-surface': '#F7F9F8',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#EFF1F0',
+        'light-surface-container': '#E1E3E2',
+        'light-on-surface': '#191C1C',
+        'light-on-surface-variant': '#444747',
+        'light-outline': '#757877',
+        'light-outline-variant': '#C4C7C6',
+        'dark-primary': '#67BD82',
+        'dark-on-primary': '#00210E',
+        'dark-primary-container': '#00522A',
+        'dark-on-primary-container': '#C3FFD0',
+        'dark-secondary': '#BEC9BE',
+        'dark-on-secondary': '#141E16',
+        'dark-surface': '#141E16',
+        'dark-surface-container-lowest': '#00210E',
+        'dark-surface-container-low': '#191C1C',
+        'dark-surface-container': '#29332B',
+        'dark-on-surface': '#EFF1F0',
+        'dark-on-surface-variant': '#BEC9BE',
+        'dark-outline': '#8E9191',
+        'dark-outline-variant': '#3F4940',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '10px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'headline': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'title': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+        'mono': ['"Fira Code"', 'monospace'],
+      },
+      fontSize: {
+        'display-md': ['36px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-md-mobile': ['28px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['28px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'headline-sm': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['13px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '500' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'mono-sm': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '240ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+    .no-scrollbar::-webkit-scrollbar { display: none; }
+    .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-screen flex flex-col bg-light-surface pb-24">
+    <!-- 1. Header Hijau Kemenag Melengkung Halus di Bawah -->
+    <header class="relative bg-kemenag-green text-light-on-primary rounded-b-xl pt-gutter-lg pb-12 px-gutter-md overflow-hidden">
+      <!-- Motif Geometris Islami Super Tipis -->
+      <svg aria-hidden="true" class="absolute inset-0 w-full h-full opacity-[0.07] pointer-events-none" xmlns="http://www.w3.org/2000/svg">
+        <defs>
+          <pattern id="islamic-geometric-home" width="80" height="80" patternUnits="userSpaceOnUse">
+            <path d="M40 4 L50 30 L76 40 L50 50 L40 76 L30 50 L4 40 L30 30 Z" fill="none" stroke="#FFFFFF" stroke-width="1"></path>
+            <rect x="16" y="16" width="48" height="48" fill="none" stroke="#C89D28" stroke-width="0.75" transform="rotate(45 40 40)"></rect>
+            <circle cx="40" cy="40" r="8" fill="none" stroke="#FFFFFF" stroke-width="0.75"></circle>
+          </pattern>
+        </defs>
+        <rect width="100%" height="100%" fill="url(#islamic-geometric-home)"></rect>
+      </svg>
+
+      <div class="relative z-10 flex items-start justify-between gap-gutter-md">
+        <div class="flex flex-col gap-gutter-xs">
+          <div class="flex items-center gap-gutter-xs">
+            <span class="w-1.5 h-1.5 rounded-full bg-kemenag-gold" aria-hidden="true"></span>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-kemenag-gold-soft tracking-wide uppercase">SIPKD • Kanwil Jateng</span>
+          </div>
+          <h1 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-light-on-primary">
+            Halo, Budi Santoso
+          </h1>
+          <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-primary/85">
+            Bidang Pendidikan Madrasah • NIP 19900412...
+          </p>
+        </div>
+
+        <!-- Ikon Notifikasi Lonceng di Kanan Atas -->
+        <button data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Notifikasi" class="relative inline-flex items-center justify-center w-10 h-10 rounded-full bg-light-surface-container-lowest/10 border border-kemenag-gold/40 text-light-on-primary hover:bg-light-surface-container-lowest/20 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-kemenag-gold transition-colors duration-state-change ease-state-change shrink-0 cursor-pointer">
+          <span class="material-symbols-outlined text-[22px]" aria-hidden="true">notifications</span>
+          <span class="w-2 h-2 rounded-full bg-kemenag-gold absolute top-2 right-2.5" aria-hidden="true"></span>
+        </button>
+      </div>
+    </header>
+
+    <!-- Bilah Pencarian Putih Mengambang di Tepi Bawah Header -->
+    <div class="px-gutter-md -mt-6 relative z-20">
+      <label for="search-kendaraan" class="relative flex items-center bg-light-surface-container-lowest rounded-md border border-light-outline-variant/60 shadow-[0_8px_24px_rgba(0,33,14,0.06)]">
+        <span class="material-symbols-outlined text-[20px] text-light-primary pl-3.5 pr-2 pointer-events-none" aria-hidden="true">search</span>
+        <input id="search-kendaraan" type="search" placeholder="Cari mobil dinas atau plat nomor..." class="w-full py-3 pr-gutter-md bg-transparent border-0 text-light-on-surface placeholder:text-light-on-surface-variant/75 font-body text-body-md focus:ring-0 focus:outline-none">
+      </label>
+    </div>
+
+    <main class="flex-1 flex flex-col gap-gutter-lg px-gutter-md pt-gutter-lg">
+      <!-- 2. Kartu Ringkas Status Peminjaman Aktif -->
+      <section aria-label="Status Peminjaman Aktif">
+        <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-light-surface-container-lowest border border-light-outline-variant/50 border-l-4 border-l-kemenag-gold rounded-lg p-gutter-md shadow-[0_8px_30px_rgba(0,33,14,0.04)] flex flex-col gap-gutter-sm">
+          <div class="flex items-center justify-between gap-gutter-sm">
+            <span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-kemenag-green-tint text-light-on-primary-container">
+              <span class="material-symbols-outlined text-[14px] text-light-primary" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">check_circle</span>
+              <span data-design-text-token="label-sm" class="font-label text-label-sm">Disetujui - Siap Diambil</span>
+            </span>
+            <span class="material-symbols-outlined text-[18px] text-kemenag-gold" aria-hidden="true">qr_code_2</span>
+          </div>
+
+          <div class="flex flex-col gap-gutter-xs">
+            <h2 data-design-text-token="title-md" class="font-headline text-title-md text-light-on-surface">
+              Toyota Innova Reborn (H 1234 XX)
+            </h2>
+            <div class="flex items-center justify-between gap-gutter-sm pt-1">
+              <div class="flex items-center gap-1.5 text-light-on-surface-variant">
+                <span class="material-symbols-outlined text-[16px]" aria-hidden="true">calendar_today</span>
+                <span data-design-text-token="body-sm" class="font-body text-body-sm">21 Des 2026 • 08:00 WIB</span>
+              </div>
+              <a href="#detail-peminjaman" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-sm bg-kemenag-green-tint text-light-primary hover:bg-light-primary hover:text-light-on-primary transition-colors duration-state-change ease-state-change shrink-0">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm">Lihat Detail</span>
+              </a>
+            </div>
+          </div>
+        </article>
+      </section>
+
+      <!-- 3. Filter Cepat (Horizontal Scrollable Pills) -->
+      <section aria-label="Filter Kendaraan" class="flex flex-col gap-gutter-sm">
+        <div class="flex items-center gap-gutter-sm overflow-x-auto no-scrollbar pb-1" role="tablist" aria-label="Kategori kendaraan dinas">
+          <button type="button" role="tab" aria-selected="true" data-filter="all" class="filter-pill shrink-0 px-gutter-md py-2 rounded-full bg-light-primary text-light-on-primary font-label text-label-md transition-colors duration-state-change ease-state-change cursor-pointer">
+            <span data-design-text-token="label-md">Semua</span>
+          </button>
+          <button type="button" role="tab" aria-selected="false" data-filter="tersedia" class="filter-pill shrink-0 px-gutter-md py-2 rounded-full bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface-variant hover:border-light-primary hover:text-light-primary font-label text-label-md transition-colors duration-state-change ease-state-change cursor-pointer">
+            <span data-design-text-token="label-md">Tersedia</span>
+          </button>
+          <button type="button" role="tab" aria-selected="false" data-filter="mpv" class="filter-pill shrink-0 px-gutter-md py-2 rounded-full bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface-variant hover:border-light-primary hover:text-light-primary font-label text-label-md transition-colors duration-state-change ease-state-change cursor-pointer">
+            <span data-design-text-token="label-md">MPV / Keluarga</span>
+          </button>
+          <button type="button" role="tab" aria-selected="false" data-filter="minibus" class="filter-pill shrink-0 px-gutter-md py-2 rounded-full bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface-variant hover:border-light-primary hover:text-light-primary font-label text-label-md transition-colors duration-state-change ease-state-change cursor-pointer">
+            <span data-design-text-token="label-md">Minibus / HiAce</span>
+          </button>
+          <button type="button" role="tab" aria-selected="false" data-filter="suv" class="filter-pill shrink-0 px-gutter-md py-2 rounded-full bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface-variant hover:border-light-primary hover:text-light-primary font-label text-label-md transition-colors duration-state-change ease-state-change cursor-pointer">
+            <span data-design-text-token="label-md">SUV</span>
+          </button>
+        </div>
+      </section>
+
+      <!-- 4. Daftar Katalog Kendaraan Dinas -->
+      <section aria-label="Katalog Kendaraan Dinas" class="flex flex-col gap-gutter-md">
+        <div class="flex items-center justify-between">
+          <h2 data-design-text-token="title-md" class="font-headline text-title-md text-light-on-surface">
+            Katalog Kendaraan Dinas
+          </h2>
+          <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">3 Unit</span>
+        </div>
+
+        <div id="vehicle-list" class="flex flex-col gap-gutter-md">
+          <!-- Kartu 1: Toyota Innova Zenix (Tersedia) -->
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" data-category="mpv" data-status="tersedia" data-search="toyota innova zenix h 1024 xa" class="vehicle-card bg-light-surface-container-lowest border border-light-outline-variant/60 rounded-lg p-gutter-md shadow-[0_8px_30px_rgba(0,33,14,0.04)] flex gap-gutter-md items-stretch">
+            <div class="w-28 shrink-0 rounded-md overflow-hidden bg-light-surface-container-low flex items-center justify-center">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrAhc6qVYSyWL-XB9KVAfVCwzAMZi7M8Qjztl7UFqaFOjcpxmQoAFFpfgpjV5Jgo3IZiespCWdM_WSJATJF6fJ-fJuugg-w1A4Xl5w_5gQW-bbzoQg3nO8jvm4m5b0hr0hxVsRNExq_2evsbBcH9GZ1alcqgwgYmXtXcqf9g_aXKmWA818k-4_RNhwoK2YVZklvbQrE6Xw7FD3eO7RsVplt7bv1VFQ7z7owgsTiEhF42nKnALhq5ft75Tw" alt="Toyota Innova Zenix" class="w-full h-full object-cover" data-stitch-original-src="f6e96aeb8ff8c045===../../images/car_innova_zenix.jpg">
+            </div>
+
+            <div class="flex-1 min-w-0 flex flex-col justify-between gap-gutter-sm">
+              <div class="flex flex-col gap-gutter-xs">
+                <div class="flex items-start justify-between gap-gutter-xs">
+                  <span class="inline-flex items-center px-2 py-0.5 rounded-sm bg-error text-on-error font-mono text-mono-sm tabular-nums">
+                    H 1024 XA
+                  </span>
+                  <span class="inline-flex items-center px-2.5 py-0.5 rounded-full bg-kemenag-green-tint text-light-on-primary-container shrink-0">
+                    <span data-design-text-token="label-sm" class="font-label text-label-sm">Tersedia</span>
+                  </span>
+                </div>
+
+                <h3 data-design-text-token="title-md" class="font-headline text-title-md text-light-on-surface">
+                  Toyota Innova Zenix
+                </h3>
+
+                <div class="flex items-center gap-gutter-sm text-light-on-surface-variant">
+                  <span class="inline-flex items-center gap-1">
+                    <span class="material-symbols-outlined text-[15px]" aria-hidden="true">airline_seat_recline_normal</span>
+                    <span data-design-text-token="body-sm" class="font-body text-body-sm">7 Kursi</span>
+                  </span>
+                  <span aria-hidden="true">•</span>
+                  <span data-design-text-token="body-sm" class="font-body text-body-sm">Otomatis</span>
+                </div>
+              </div>
+
+              <!-- COMPONENT: button-primary -->
+              <button data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="button" class="w-full inline-flex items-center justify-center gap-gutter-xs px-gutter-md py-2 rounded bg-light-primary text-light-on-primary font-label text-label-md hover:bg-kemenag-green-dark focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary transition-colors duration-state-change ease-state-change cursor-pointer">
+                <span data-design-text-token="label-md">Ajukan Pinjam</span>
+              </button>
+            </div>
+          </article>
+
+          <!-- Kartu 2: Mitsubishi Xpander (Dibooking) -->
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" data-category="mpv" data-status="dibooking" data-search="mitsubishi xpander h 1458 xb" class="vehicle-card bg-light-surface-container-lowest border border-light-outline-variant/60 rounded-lg p-gutter-md shadow-[0_8px_30px_rgba(0,33,14,0.04)] flex gap-gutter-md items-stretch">
+            <div class="w-28 shrink-0 rounded-md overflow-hidden bg-light-surface-container-low flex items-center justify-center">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrDHPKr5J_cYWrwATDBnC4WsV1sQoT0jM9JQu2Poty4XC7D8VDwGiuShbqdoDUsg2Wyp3aoDbc9wIGrUYf3B5qjSOO0xWd2hdPs4ztadu25-lZMza4M15oShM_WG_hDH0TeXyKWGfUtAs8HPO44yEkf_G42Dwfl-KJfcr1lfKpobTwdbypiPBb6c72TGNe8SP0-nMV8VBnfBmqn84TFOE-9nn9ceWgeHWqNnrrIQocTKdPBqyw" alt="Mitsubishi Xpander" class="w-full h-full object-cover" data-stitch-original-src="a1d3c03674eff16e===../../images/car_xpander.jpg">
+            </div>
+
+            <div class="flex-1 min-w-0 flex flex-col justify-between gap-gutter-sm">
+              <div class="flex flex-col gap-gutter-xs">
+                <div class="flex items-start justify-between gap-gutter-xs">
+                  <span class="inline-flex items-center px-2 py-0.5 rounded-sm bg-error text-on-error font-mono text-mono-sm tabular-nums">
+                    H 1458 XB
+                  </span>
+                  <span class="inline-flex items-center px-2.5 py-0.5 rounded-full bg-kemenag-gold-soft text-light-on-surface shrink-0">
+                    <span data-design-text-token="label-sm" class="font-label text-label-sm">Dibooking</span>
+                  </span>
+                </div>
+
+                <h3 data-design-text-token="title-md" class="font-headline text-title-md text-light-on-surface">
+                  Mitsubishi Xpander
+                </h3>
+
+                <div class="flex items-center gap-gutter-sm text-light-on-surface-variant">
+                  <span class="inline-flex items-center gap-1">
+                    <span class="material-symbols-outlined text-[15px]" aria-hidden="true">airline_seat_recline_normal</span>
+                    <span data-design-text-token="body-sm" class="font-body text-body-sm">7 Kursi</span>
+                  </span>
+                  <span aria-hidden="true">•</span>
+                  <span data-design-text-token="body-sm" class="font-body text-body-sm">Manual</span>
+                </div>
+              </div>
+
+              <div class="flex items-center gap-1.5 text-light-on-surface-variant pt-1">
+                <span class="material-symbols-outlined text-[16px] text-kemenag-gold" aria-hidden="true">schedule</span>
+                <span data-design-text-token="body-sm" class="font-body text-body-sm">Terjadwal hingga 15:00 WIB</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Kartu 3: Toyota HiAce (Dipinjam) -->
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" data-category="minibus" data-status="dipinjam" data-search="toyota hiace h 7012 xc" class="vehicle-card bg-light-surface-container-lowest border border-light-outline-variant/60 rounded-lg p-gutter-md shadow-[0_8px_30px_rgba(0,33,14,0.04)] flex gap-gutter-md items-stretch">
+            <div class="w-28 shrink-0 rounded-md overflow-hidden bg-light-surface-container-low flex items-center justify-center">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrDUMvAtQYWl6xJHhAEg2jCzj4iAzIFcdwOjEw4g-BhbvXnaf3DAdcbmpkykOWXCGaMEyjKdFr4hqJ7364PuufTOAjvM1pViDEsEdeXffiUkVCkqob8dijTC5MVYqeUEtCU9vUvVqgmpsQadH05flJJUUVkzNa-FarbKjFoiwNJ_BDoAfbr3oeIB5cGCs8RZi_EGceli82JU5Nb9bsyZBBcvsxB1cgXWBRL1JK_D5fXW9ls" alt="Toyota HiAce" class="w-full h-full object-cover" data-stitch-original-src="ead24a129bef8473===../../images/car_hiace.jpg">
+            </div>
+
+            <div class="flex-1 min-w-0 flex flex-col justify-between gap-gutter-sm">
+              <div class="flex flex-col gap-gutter-xs">
+                <div class="flex items-start justify-between gap-gutter-xs">
+                  <span class="inline-flex items-center px-2 py-0.5 rounded-sm bg-error text-on-error font-mono text-mono-sm tabular-nums">
+                    H 7012 XC
+                  </span>
+                  <span class="inline-flex items-center px-2.5 py-0.5 rounded-full bg-light-surface-container text-light-on-surface-variant shrink-0">
+                    <span data-design-text-token="label-sm" class="font-label text-label-sm">Dipinjam</span>
+                  </span>
+                </div>
+
+                <h3 data-design-text-token="title-md" class="font-headline text-title-md text-light-on-surface">
+                  Toyota HiAce
+                </h3>
+
+                <div class="flex items-center gap-gutter-sm text-light-on-surface-variant">
+                  <span class="inline-flex items-center gap-1">
+                    <span class="material-symbols-outlined text-[15px]" aria-hidden="true">airline_seat_recline_normal</span>
+                    <span data-design-text-token="body-sm" class="font-body text-body-sm">14 Kursi</span>
+                  </span>
+                  <span aria-hidden="true">•</span>
+                  <span data-design-text-token="body-sm" class="font-body text-body-sm">Manual</span>
+                </div>
+              </div>
+
+              <div class="flex items-center gap-1.5 text-light-on-surface-variant pt-1">
+                <span class="material-symbols-outlined text-[16px]" aria-hidden="true">assignment_ind</span>
+                <span data-design-text-token="body-sm" class="font-body text-body-sm">Dinas Luar Kota • 22 Des</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <!-- 5. Bottom Navigation Bar Putih Bersih (4 Menu) -->
+    <nav aria-label="Navigasi Utama" class="fixed bottom-0 inset-x-0 z-30 bg-light-surface-container-lowest border-t border-light-outline-variant/60 shadow-[0_-4px_20px_rgba(0,33,14,0.04)]">
+      <div class="grid grid-cols-4 h-16 max-w-md mx-auto">
+        <a href="#beranda" aria-current="page" class="flex flex-col items-center justify-center gap-1 text-light-primary focus-visible:outline-none focus-visible:bg-light-surface-container-low">
+          <span class="material-symbols-outlined text-[22px]" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">home</span>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm">Beranda</span>
+        </a>
+        <a href="#peminjaman-saya" class="flex flex-col items-center justify-center gap-1 text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change ease-state-change focus-visible:outline-none focus-visible:bg-light-surface-container-low">
+          <span class="material-symbols-outlined text-[22px]" aria-hidden="true">directions_car</span>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm">Peminjaman Saya</span>
+        </a>
+        <a href="#riwayat" class="flex flex-col items-center justify-center gap-1 text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change ease-state-change focus-visible:outline-none focus-visible:bg-light-surface-container-low">
+          <span class="material-symbols-outlined text-[22px]" aria-hidden="true">history</span>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm">Riwayat</span>
+        </a>
+        <a href="#profil" class="flex flex-col items-center justify-center gap-1 text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change ease-state-change focus-visible:outline-none focus-visible:bg-light-surface-container-low">
+          <span class="material-symbols-outlined text-[22px]" aria-hidden="true">person</span>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm">Profil</span>
+        </a>
+      </div>
+    </nav>
+  </div>
+
+  <script>
+    (function () {
+      var pills = document.querySelectorAll('.filter-pill');
+      var cards = document.querySelectorAll('.vehicle-card');
+      var searchInput = document.getElementById('search-kendaraan');
+      var activeFilter = 'all';
+
+      function applyFilters() {
+        var query = searchInput ? searchInput.value.trim().toLowerCase() : '';
+        cards.forEach(function (card) {
+          var cat = card.getAttribute('data-category');
+          var status = card.getAttribute('data-status');
+          var searchText = card.getAttribute('data-search') || '';
+          var matchesFilter =
+            activeFilter === 'all' ||
+            (activeFilter === 'tersedia' && status === 'tersedia') ||
+            cat === activeFilter;
+          var matchesSearch = !query || searchText.indexOf(query) !== -1;
+          card.hidden = !(matchesFilter && matchesSearch);
+        });
+      }
+
+      pills.forEach(function (pill) {
+        pill.addEventListener('click', function () {
+          activeFilter = pill.getAttribute('data-filter');
+          pills.forEach(function (p) {
+            var isSelected = p === pill;
+            p.setAttribute('aria-selected', isSelected ? 'true' : 'false');
+            if (isSelected) {
+              p.className = 'filter-pill shrink-0 px-gutter-md py-2 rounded-full bg-light-primary text-light-on-primary font-label text-label-md transition-colors duration-state-change ease-state-change cursor-pointer';
+            } else {
+              p.className = 'filter-pill shrink-0 px-gutter-md py-2 rounded-full bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface-variant hover:border-light-primary hover:text-light-primary font-label text-label-md transition-colors duration-state-change ease-state-change cursor-pointer';
+            }
+          });
+          applyFilters();
+        });
+      });
+
+      if (searchInput) {
+        searchInput.addEventListener('input', applyFilters);
+      }
+    })();
+  </script>
+
+
+</body></html>

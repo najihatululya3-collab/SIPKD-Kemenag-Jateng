@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="SIPKD Kanwil Kemenag Jateng">
+  <rect width="512" height="512" rx="112" fill="#006837" />
+  <circle cx="256" cy="256" r="196" fill="#004D29" stroke="#C89D28" stroke-width="14" />
+  <g fill="#FFFFFF">
+    <!-- Institutional pediment -->
+    <polygon points="256,126 146,196 366,196" />
+    <rect x="142" y="202" width="228" height="20" rx="4" />
+    <!-- 4 pillars -->
+    <rect x="166" y="232" width="26" height="102" rx="4" />
+    <rect x="218" y="232" width="26" height="102" rx="4" />
+    <rect x="268" y="232" width="26" height="102" rx="4" />
+    <rect x="320" y="232" width="26" height="102" rx="4" />
+    <!-- Base steps -->
+    <rect x="142" y="340" width="228" height="20" rx="4" />
+    <rect x="128" y="366" width="256" height="22" rx="6" fill="#C89D28" />
+  </g>
+</svg>

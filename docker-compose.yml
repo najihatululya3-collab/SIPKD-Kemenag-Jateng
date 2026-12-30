@@ -1,0 +1,38 @@
+services:
+  sipkd:
+    build:
+      context: .
+      dockerfile: Dockerfile
+      args:
+        VITE_API_BASE_URL: ${VITE_API_BASE_URL:-}
+    container_name: sipkd-kemenag-jateng
+    restart: unless-stopped
+    env_file:
+      - .env
+    environment:
+      NODE_ENV: production
+      PORT: ${PORT:-3000}
+      TRUST_PROXY: ${TRUST_PROXY:-1}
+      DATABASE_PATH: /var/lib/sipkd/sipkd.db
+      BACKUP_DIR: /var/lib/sipkd/backups
+    ports:
+      # Bind ke loopback host agar hanya dapat diakses melalui reverse proxy HTTPS (Nginx/Caddy)
+      - "127.0.0.1:3000:3000"
+    volumes:
+      - sipkd_data:/var/lib/sipkd
+    healthcheck:
+      test:
+        [
+          "CMD",
+          "node",
+          "-e",
+          "fetch('http://127.0.0.1:3000/api/health').then(r => process.exit(r.ok ? 0 : 1)).catch(() => process.exit(1))",
+        ]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+      start_period: 15s
+
+volumes:
+  sipkd_data:
+    name: sipkd_persistent_data

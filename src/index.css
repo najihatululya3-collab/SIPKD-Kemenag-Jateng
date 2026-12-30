@@ -1,0 +1,127 @@
+@import "tailwindcss";
+
+@theme {
+  --color-kemenag-green: #006837;
+  --color-kemenag-gold: #C89D28;
+  --color-kemenag-gold-soft: #FFEFD2;
+  --color-kemenag-green-tint: #E9F4E7;
+  --color-kemenag-green-dark: #00391B;
+
+  --color-error: #BA1A1A;
+  --color-on-error: #FFFFFF;
+  --color-success: #16A34A;
+  --color-on-success: #272727;
+  --color-success-tint: #DCFCE7;
+  --color-danger: #DC2626;
+  --color-on-danger: #FFFFFF;
+  --color-warning: #EA580C;
+  --color-warning-tint: #FFEDD5;
+
+  --color-light-primary: #006837;
+  --color-light-on-primary: #FFFFFF;
+  --color-light-primary-container: #E9F4E7;
+  --color-light-on-primary-container: #00210E;
+  --color-light-secondary: #576157;
+  --color-light-on-secondary: #FFFFFF;
+  --color-light-surface: #F7F9F8;
+  --color-light-surface-container-lowest: #FFFFFF;
+  --color-light-surface-container-low: #EFF1F0;
+  --color-light-surface-container: #E1E3E2;
+  --color-light-on-surface: #191C1C;
+  --color-light-on-surface-variant: #444747;
+  --color-light-outline: #757877;
+  --color-light-outline-variant: #C4C7C6;
+
+  --font-display: "Plus Jakarta Sans", system-ui, sans-serif;
+  --font-headline: "Plus Jakarta Sans", system-ui, sans-serif;
+  --font-title: "Plus Jakarta Sans", system-ui, sans-serif;
+  --font-body: "DM Sans", system-ui, sans-serif;
+  --font-label: "DM Sans", system-ui, sans-serif;
+  --font-mono: "Fira Code", ui-monospace, monospace;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-body);
+    background-color: var(--color-light-surface);
+    color: var(--color-light-on-surface);
+  }
+
+  button,
+  a,
+  select,
+  input,
+  textarea {
+    transition-timing-function: cubic-bezier(0.16, 1, 0.3, 1);
+  }
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+@media print {
+  @page {
+    size: A4 landscape;
+    margin: 12mm;
+  }
+
+  .no-print {
+    display: none !important;
+  }
+
+  html,
+  body,
+  #root,
+  main {
+    background: #FFFFFF !important;
+    height: auto !important;
+    min-height: 0 !important;
+    overflow: visible !important;
+    padding: 0 !important;
+    margin: 0 !important;
+  }
+
+  div.h-\[100dvh\] {
+    height: auto !important;
+    overflow: visible !important;
+    display: block !important;
+  }
+
+  .print-only-sheet {
+    position: static !important;
+    width: 100% !important;
+    max-width: none !important;
+    box-shadow: none !important;
+    border: none !important;
+    border-radius: 0 !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    background: #FFFFFF !important;
+  }
+
+  .print-only-sheet table {
+    width: 100% !important;
+    border-collapse: collapse !important;
+    font-size: 10px !important;
+  }
+
+  .print-only-sheet th,
+  .print-only-sheet td {
+    border: 1px solid #C4C7C6 !important;
+    padding: 5px 6px !important;
+  }
+
+  .print-only-sheet thead {
+    display: table-header-group;
+  }
+
+  .print-only-sheet tr {
+    page-break-inside: avoid;
+  }
+}

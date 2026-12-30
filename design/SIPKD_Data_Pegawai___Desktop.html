@@ -1,0 +1,431 @@
+<!DOCTYPE html><html lang="id"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Data Pegawai — SIPKD Kanwil Kemenag Prov. Jawa Tengah</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="d981a35018878c58===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'kemenag-green': '#006837',
+        'kemenag-gold': '#C89D28',
+        'kemenag-gold-soft': '#FFEFD2',
+        'kemenag-green-tint': '#E9F4E7',
+        'kemenag-green-dark': '#00391B',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+        'success': '#16A34A',
+        'on-success': '#272727',
+        'success-tint': '#DCFCE7',
+        'danger': '#DC2626',
+        'on-danger': '#FFFFFF',
+        'warning': '#EA580C',
+        'warning-tint': '#FFEDD5',
+        'light-primary': '#006837',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#E9F4E7',
+        'light-on-primary-container': '#00210E',
+        'light-secondary': '#576157',
+        'light-on-secondary': '#FFFFFF',
+        'light-surface': '#F7F9F8',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#EFF1F0',
+        'light-surface-container': '#E1E3E2',
+        'light-on-surface': '#191C1C',
+        'light-on-surface-variant': '#444747',
+        'light-outline': '#757877',
+        'light-outline-variant': '#C4C7C6',
+        'dark-primary': '#67BD82',
+        'dark-on-primary': '#00210E',
+        'dark-primary-container': '#00522A',
+        'dark-on-primary-container': '#C3FFD0',
+        'dark-secondary': '#BEC9BE',
+        'dark-on-secondary': '#141E16',
+        'dark-surface': '#141E16',
+        'dark-surface-container-lowest': '#00210E',
+        'dark-surface-container-low': '#191C1C',
+        'dark-surface-container': '#29332B',
+        'dark-on-surface': '#EFF1F0',
+        'dark-on-surface-variant': '#BEC9BE',
+        'dark-outline': '#8E9191',
+        'dark-outline-variant': '#3F4940',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '10px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'headline': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'title': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+        'mono': ['"Fira Code"', 'monospace'],
+      },
+      fontSize: {
+        'display-md': ['36px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-md-mobile': ['28px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['28px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'headline-sm': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['13px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '500' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'mono-sm': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '240ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-screen flex bg-light-surface">
+    <!-- 1. Sidebar Kiri (Hijau Kemenag #006837) -->
+    <aside aria-label="Navigasi Admin BMN" class="w-60 shrink-0 min-h-screen bg-kemenag-green text-light-on-primary flex flex-col justify-between">
+      <div class="flex flex-col">
+        <!-- Brand Header -->
+        <div class="px-gutter-lg py-gutter-lg border-b border-light-on-primary/15 flex items-center gap-gutter-sm">
+          <div class="w-10 h-10 rounded-full bg-light-surface-container-lowest/10 border border-kemenag-gold/70 flex items-center justify-center shrink-0" role="img" aria-label="Placeholder Logo Kemenag">
+            <div class="w-8 h-8 rounded-full bg-light-surface-container-lowest flex items-center justify-center">
+              <span class="material-symbols-outlined text-[18px] text-kemenag-green" aria-hidden="true">account_balance</span>
+            </div>
+          </div>
+          <div class="flex flex-col min-w-0">
+            <span data-design-text-token="title-md" class="font-headline text-title-md text-light-on-primary leading-tight">SIPKD Kanwil Jateng</span>
+            <span data-design-text-token="body-sm" class="font-body text-body-sm text-kemenag-gold-soft/90">Pengelola BMN</span>
+          </div>
+        </div>
+
+        <!-- Daftar Menu -->
+        <nav aria-label="Menu Utama" class="px-gutter-sm py-gutter-md flex flex-col gap-1">
+          <a href="#dashboard" class="flex items-center gap-3 px-3 py-2.5 rounded-sm text-light-on-primary/85 hover:bg-kemenag-green-dark/40 hover:text-light-on-primary transition-colors duration-state-change ease-state-change">
+            <span class="material-symbols-outlined text-[20px]" style="font-variation-settings: &#39;wght&#39; 300;" aria-hidden="true">dashboard</span>
+            <span data-design-text-token="label-md" class="font-label text-label-md">Dashboard</span>
+          </a>
+
+          <a href="#pengajuan-masuk" class="flex items-center justify-between gap-2 px-3 py-2.5 rounded-sm text-light-on-primary/85 hover:bg-kemenag-green-dark/40 hover:text-light-on-primary transition-colors duration-state-change ease-state-change">
+            <span class="flex items-center gap-3">
+              <span class="material-symbols-outlined text-[20px]" style="font-variation-settings: &#39;wght&#39; 300;" aria-hidden="true">inbox</span>
+              <span data-design-text-token="label-md" class="font-label text-label-md">Pengajuan Masuk</span>
+            </span>
+            <span class="inline-flex items-center justify-center min-w-6 h-5 px-1.5 rounded-full bg-kemenag-gold text-kemenag-green-dark font-label text-label-sm font-bold tabular-nums">4</span>
+          </a>
+
+          <a href="#armada" class="flex items-center gap-3 px-3 py-2.5 rounded-sm text-light-on-primary/85 hover:bg-kemenag-green-dark/40 hover:text-light-on-primary transition-colors duration-state-change ease-state-change">
+            <span class="material-symbols-outlined text-[20px]" style="font-variation-settings: &#39;wght&#39; 300;" aria-hidden="true">directions_car</span>
+            <span data-design-text-token="label-md" class="font-label text-label-md">Data Armada &amp; QR Code</span>
+          </a>
+
+          <a href="#log-gerbang" class="flex items-center gap-3 px-3 py-2.5 rounded-sm text-light-on-primary/85 hover:bg-kemenag-green-dark/40 hover:text-light-on-primary transition-colors duration-state-change ease-state-change">
+            <span class="material-symbols-outlined text-[20px]" style="font-variation-settings: &#39;wght&#39; 300;" aria-hidden="true">swap_horiz</span>
+            <span data-design-text-token="label-md" class="font-label text-label-md">Log Gerbang Kendaraan</span>
+          </a>
+
+          <a href="#laporan" class="flex items-center gap-3 px-3 py-2.5 rounded-sm text-light-on-primary/85 hover:bg-kemenag-green-dark/40 hover:text-light-on-primary transition-colors duration-state-change ease-state-change">
+            <span class="material-symbols-outlined text-[20px]" style="font-variation-settings: &#39;wght&#39; 300;" aria-hidden="true">description</span>
+            <span data-design-text-token="label-md" class="font-label text-label-md">Laporan &amp; Berita Acara</span>
+          </a>
+
+          <a href="#pegawai" aria-current="page" class="flex items-center gap-3 px-3 py-2.5 rounded-sm bg-kemenag-green-dark/70 border-l-4 border-l-kemenag-gold text-light-on-primary">
+            <span class="material-symbols-outlined text-[20px] text-kemenag-gold" style="font-variation-settings: &#39;wght&#39; 300;" aria-hidden="true">group</span>
+            <span data-design-text-token="label-lg" class="font-label text-label-lg">Data Pegawai</span>
+          </a>
+
+          <a href="#pengaturan" class="flex items-center gap-3 px-3 py-2.5 rounded-sm text-light-on-primary/85 hover:bg-kemenag-green-dark/40 hover:text-light-on-primary transition-colors duration-state-change ease-state-change">
+            <span class="material-symbols-outlined text-[20px]" style="font-variation-settings: &#39;wght&#39; 300;" aria-hidden="true">settings</span>
+            <span data-design-text-token="label-md" class="font-label text-label-md">Pengaturan</span>
+          </a>
+        </nav>
+      </div>
+
+      <!-- Footer Sidebar -->
+      <div class="px-gutter-lg py-gutter-md border-t border-light-on-primary/15">
+        <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-primary/75">
+          Kanwil Kemenag Prov. Jawa Tengah
+        </p>
+      </div>
+    </aside>
+
+    <!-- Area Konten Utama -->
+    <div class="flex-1 min-w-0 flex flex-col">
+      <!-- 2. Top Header (Putih bersih) -->
+      <header class="bg-light-surface-container-lowest border-b border-light-outline-variant/60 px-gutter-lg py-gutter-md flex flex-wrap items-center justify-between gap-gutter-md">
+        <div class="flex flex-col gap-0.5">
+          <nav aria-label="Breadcrumb" class="flex items-center gap-1.5 font-body text-body-sm text-light-on-surface-variant">
+            <span data-design-text-token="body-sm">Admin</span>
+            <span class="material-symbols-outlined text-[14px]" aria-hidden="true">chevron_right</span>
+            <span data-design-text-token="body-sm" class="text-light-primary font-medium">Data Pegawai</span>
+          </nav>
+          <h1 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface">
+            Direktori Pegawai &amp; Hak Akses
+          </h1>
+        </div>
+
+        <div class="flex items-center gap-gutter-sm">
+          <button data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="button" class="inline-flex items-center gap-1.5 px-gutter-md py-2.5 rounded bg-light-primary text-light-on-primary font-label text-label-md shadow-sm hover:bg-kemenag-green-dark transition-colors cursor-pointer whitespace-nowrap">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">person_add</span>
+            <span data-design-text-token="label-md">Tambah Pegawai</span>
+          </button>
+        </div>
+      </header>
+
+      <!-- Konten Utama -->
+      <main class="p-gutter-lg flex flex-col gap-gutter-md">
+        <!-- Baris Pencarian & Filter Bidang -->
+        <section aria-label="Filter Data Pegawai" class="bg-light-surface-container-lowest border border-light-outline-variant/60 rounded-md p-gutter-md flex flex-wrap items-center gap-gutter-sm">
+          <div class="relative flex-1 min-w-64">
+            <span class="material-symbols-outlined text-[18px] text-light-on-surface-variant absolute left-3 top-1/2 -translate-y-1/2 pointer-events-none" aria-hidden="true">search</span>
+            <label for="search-pegawai" class="sr-only">Cari pegawai</label>
+            <input id="search-pegawai" type="search" placeholder="Cari nama pegawai atau NIP..." class="w-full pl-9 pr-3 py-2 rounded border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface placeholder:text-light-on-surface-variant/70 font-body text-body-md focus:border-light-primary focus:ring-2 focus:ring-light-primary/20 focus:outline-none">
+          </div>
+
+          <label for="filter-bidang" class="sr-only">Filter Bidang</label>
+          <select id="filter-bidang" class="pl-3.5 pr-8 py-2 rounded border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface font-body text-body-md focus:border-light-primary focus:ring-2 focus:ring-light-primary/20 focus:outline-none cursor-pointer">
+            <option value="all">Semua Bidang</option>
+            <option value="madrasah">Pendidikan Madrasah</option>
+            <option value="urais">Urusan Agama Islam</option>
+            <option value="phu">Penyelenggaraan Haji &amp; Umrah</option>
+            <option value="umum">Subbag Umum &amp; BMN</option>
+          </select>
+        </section>
+
+        <!-- Grid 2 Kolom: Tabel Pegawai + Preview Profil Pegawai -->
+        <div class="grid grid-cols-1 xl:grid-cols-[1fr_320px] gap-gutter-lg items-start">
+          <section aria-label="Tabel Pegawai" class="bg-light-surface-container-lowest border border-light-outline-variant/60 rounded-md shadow-[0_4px_20px_rgba(0,33,14,0.03)] overflow-hidden">
+            <div class="overflow-x-auto">
+              <table class="w-full text-left border-collapse">
+                <thead>
+                  <tr class="bg-light-surface-container-low/70 border-b border-light-outline-variant/60">
+                    <th scope="col" class="px-3.5 py-3 font-label text-label-sm text-light-on-surface-variant whitespace-nowrap">Nama &amp; NIP</th>
+                    <th scope="col" class="px-3 py-3 font-label text-label-sm text-light-on-surface-variant whitespace-nowrap">Bidang / Unit</th>
+                    <th scope="col" class="px-3 py-3 font-label text-label-sm text-light-on-surface-variant whitespace-nowrap">Status Akun</th>
+                    <th scope="col" class="px-3.5 py-3 font-label text-label-sm text-light-on-surface-variant text-right whitespace-nowrap">Aksi</th>
+                  </tr>
+                </thead>
+                <tbody class="divide-y divide-light-outline-variant/40">
+                  <tr class="pegawai-row bg-kemenag-green-tint/35 cursor-pointer" data-bidang="madrasah" data-search="budi santoso 19900412" data-nama="Budi Santoso, S.Pd.I" data-nip="199004122015031002" data-unit="Bidang Pendidikan Madrasah" data-jabatan="Analis Data Pendidikan" data-telp="0812-2841-9032" data-total="12 Kali">
+                    <td class="px-3.5 py-3.5 align-middle">
+                      <div class="flex flex-col">
+                        <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">Budi Santoso, S.Pd.I</span>
+                        <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums">199004122015031002</span>
+                      </div>
+                    </td>
+                    <td class="px-3 py-3.5 align-middle">
+                      <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface">Bidang Pendidikan Madrasah</span>
+                    </td>
+                    <td class="px-3 py-3.5 align-middle">
+                      <span class="inline-flex items-center px-2.5 py-1 rounded-full bg-kemenag-green-tint text-kemenag-green-dark font-label text-label-sm whitespace-nowrap">Aktif</span>
+                    </td>
+                    <td class="px-3.5 py-3.5 align-middle text-right">
+                      <button type="button" class="inline-flex items-center gap-1 px-2.5 py-1.5 rounded-sm border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface hover:bg-light-surface-container-low font-label text-label-sm cursor-pointer whitespace-nowrap">
+                        <span class="material-symbols-outlined text-[15px]" aria-hidden="true">visibility</span>
+                        <span data-design-text-token="label-sm">Preview</span>
+                      </button>
+                    </td>
+                  </tr>
+
+                  <tr class="pegawai-row hover:bg-light-surface/60 transition-colors cursor-pointer" data-bidang="urais" data-search="siti aminah 19780614" data-nama="Dra. Siti Aminah, M.Ag" data-nip="197806142005012004" data-unit="Bidang Urusan Agama Islam" data-jabatan="Kepala Seksi Kepenghuluan" data-telp="0813-9011-4421" data-total="9 Kali">
+                    <td class="px-3.5 py-3.5 align-middle">
+                      <div class="flex flex-col">
+                        <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">Dra. Siti Aminah, M.Ag</span>
+                        <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums">197806142005012004</span>
+                      </div>
+                    </td>
+                    <td class="px-3 py-3.5 align-middle">
+                      <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface">Bidang Urusan Agama Islam</span>
+                    </td>
+                    <td class="px-3 py-3.5 align-middle">
+                      <span class="inline-flex items-center px-2.5 py-1 rounded-full bg-kemenag-green-tint text-kemenag-green-dark font-label text-label-sm whitespace-nowrap">Aktif</span>
+                    </td>
+                    <td class="px-3.5 py-3.5 align-middle text-right">
+                      <button type="button" class="inline-flex items-center gap-1 px-2.5 py-1.5 rounded-sm border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface hover:bg-light-surface-container-low font-label text-label-sm cursor-pointer whitespace-nowrap">
+                        <span class="material-symbols-outlined text-[15px]" aria-hidden="true">visibility</span>
+                        <span data-design-text-token="label-sm">Preview</span>
+                      </button>
+                    </td>
+                  </tr>
+
+                  <tr class="pegawai-row hover:bg-light-surface/60 transition-colors cursor-pointer" data-bidang="phu" data-search="ahmad fauzi 19841103" data-nama="H. Ahmad Fauzi, S.H.I" data-nip="198411032009121003" data-unit="Bidang PHU" data-jabatan="Penelaah Dokumen Haji" data-telp="0815-7730-1129" data-total="7 Kali">
+                    <td class="px-3.5 py-3.5 align-middle">
+                      <div class="flex flex-col">
+                        <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">H. Ahmad Fauzi, S.H.I</span>
+                        <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums">198411032009121003</span>
+                      </div>
+                    </td>
+                    <td class="px-3 py-3.5 align-middle">
+                      <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface">Bidang PHU</span>
+                    </td>
+                    <td class="px-3 py-3.5 align-middle">
+                      <span class="inline-flex items-center px-2.5 py-1 rounded-full bg-kemenag-green-tint text-kemenag-green-dark font-label text-label-sm whitespace-nowrap">Aktif</span>
+                    </td>
+                    <td class="px-3.5 py-3.5 align-middle text-right">
+                      <button type="button" class="inline-flex items-center gap-1 px-2.5 py-1.5 rounded-sm border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface hover:bg-light-surface-container-low font-label text-label-sm cursor-pointer whitespace-nowrap">
+                        <span class="material-symbols-outlined text-[15px]" aria-hidden="true">visibility</span>
+                        <span data-design-text-token="label-sm">Preview</span>
+                      </button>
+                    </td>
+                  </tr>
+
+                  <tr class="pegawai-row hover:bg-light-surface/60 transition-colors cursor-pointer" data-bidang="umum" data-search="rina kartika 19920817" data-nama="Rina Kartika, S.Kom" data-nip="199208172019032011" data-unit="Subbag Umum &amp; BMN" data-jabatan="Pranata Komputer Ahli Pertama" data-telp="0857-4022-8810" data-total="5 Kali">
+                    <td class="px-3.5 py-3.5 align-middle">
+                      <div class="flex flex-col">
+                        <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">Rina Kartika, S.Kom</span>
+                        <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums">199208172019032011</span>
+                      </div>
+                    </td>
+                    <td class="px-3 py-3.5 align-middle">
+                      <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface">Subbag Umum &amp; BMN</span>
+                    </td>
+                    <td class="px-3 py-3.5 align-middle">
+                      <span class="inline-flex items-center px-2.5 py-1 rounded-full bg-kemenag-gold-soft text-light-on-surface font-label text-label-sm whitespace-nowrap">Admin BMN</span>
+                    </td>
+                    <td class="px-3.5 py-3.5 align-middle text-right">
+                      <button type="button" class="inline-flex items-center gap-1 px-2.5 py-1.5 rounded-sm border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface hover:bg-light-surface-container-low font-label text-label-sm cursor-pointer whitespace-nowrap">
+                        <span class="material-symbols-outlined text-[15px]" aria-hidden="true">visibility</span>
+                        <span data-design-text-token="label-sm">Preview</span>
+                      </button>
+                    </td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </section>
+
+          <!-- Panel Kanan: Preview Profil Pegawai -->
+          <aside aria-label="Preview Profil Pegawai" class="bg-light-surface-container-lowest border border-light-outline-variant/60 rounded-md shadow-[0_4px_20px_rgba(0,33,14,0.03)] p-gutter-md flex flex-col gap-gutter-md">
+            <div class="flex items-center gap-3 border-b border-light-outline-variant/50 pb-3">
+              <div class="w-11 h-11 rounded-full bg-kemenag-green-tint text-kemenag-green-dark flex items-center justify-center shrink-0">
+                <span class="material-symbols-outlined text-[22px]" aria-hidden="true">person</span>
+              </div>
+              <div class="flex flex-col min-w-0">
+                <h2 id="pegawai-preview-nama" data-design-text-token="title-md" class="font-headline text-title-md text-light-on-surface">Budi Santoso, S.Pd.I</h2>
+                <span id="pegawai-preview-nip" data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums">199004122015031002</span>
+              </div>
+            </div>
+
+            <div class="flex flex-col gap-2.5">
+              <div class="flex items-center justify-between gap-2">
+                <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Unit Kerja</span>
+                <span id="pegawai-preview-unit" data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface text-right">Bidang Pendidikan Madrasah</span>
+              </div>
+              <div class="flex items-center justify-between gap-2">
+                <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Jabatan</span>
+                <span id="pegawai-preview-jabatan" data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface text-right">Analis Data Pendidikan</span>
+              </div>
+              <div class="flex items-center justify-between gap-2">
+                <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">No. WhatsApp</span>
+                <span id="pegawai-preview-telp" data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface tabular-nums">0812-2841-9032</span>
+              </div>
+              <div class="flex items-center justify-between gap-2">
+                <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Total Peminjaman</span>
+                <span id="pegawai-preview-total" data-design-text-token="label-md" class="font-label text-label-md text-light-primary tabular-nums">12 Kali</span>
+              </div>
+            </div>
+
+            <div class="pt-2 border-t border-light-outline-variant/50 flex items-center gap-2">
+              <button type="button" class="flex-1 px-3 py-2 rounded-sm border border-light-primary text-light-primary hover:bg-kemenag-green-tint font-label text-label-sm transition-colors cursor-pointer">
+                <span data-design-text-token="label-sm">Reset Kata Sandi</span>
+              </button>
+            </div>
+          </aside>
+        </div>
+      </main>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      const rows = document.querySelectorAll('.pegawai-row');
+      const searchInput = document.getElementById('search-pegawai');
+      const bidangSelect = document.getElementById('filter-bidang');
+
+      const preview = {
+        nama: document.getElementById('pegawai-preview-nama'),
+        nip: document.getElementById('pegawai-preview-nip'),
+        unit: document.getElementById('pegawai-preview-unit'),
+        jabatan: document.getElementById('pegawai-preview-jabatan'),
+        telp: document.getElementById('pegawai-preview-telp'),
+        total: document.getElementById('pegawai-preview-total')
+      };
+
+      function filterPegawai() {
+        const q = searchInput.value.trim().toLowerCase();
+        const bidang = bidangSelect.value;
+        rows.forEach(function (row) {
+          const matchSearch = !q || row.dataset.search.toLowerCase().includes(q);
+          const matchBidang = bidang === 'all' || row.dataset.bidang === bidang;
+          row.hidden = !(matchSearch && matchBidang);
+        });
+      }
+
+      searchInput.addEventListener('input', filterPegawai);
+      bidangSelect.addEventListener('change', filterPegawai);
+
+      rows.forEach(function (row) {
+        row.addEventListener('click', function () {
+          rows.forEach(function (r) { r.classList.remove('bg-kemenag-green-tint/35'); });
+          row.classList.add('bg-kemenag-green-tint/35');
+          preview.nama.textContent = row.dataset.nama;
+          preview.nip.textContent = row.dataset.nip;
+          preview.unit.textContent = row.dataset.unit;
+          preview.jabatan.textContent = row.dataset.jabatan;
+          preview.telp.textContent = row.dataset.telp;
+          preview.total.textContent = row.dataset.total;
+        });
+      });
+    })();
+  </script>
+
+
+</body></html>
